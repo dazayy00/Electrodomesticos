@@ -1,0 +1,7 @@
+GUI\MainFrame.class
+GUI\MainFrame$1.class
+Logic\ElectrodomesticoService.class
+Model\Electrodomestico.class
+Model\Television.class
+Model\Lavadora.class
+GUI\Main.class
